@@ -1,7 +1,7 @@
 {
   "channel": "stable",
   "version": "0.9.25",
-  "published_at": "2026-12-04T19:34:21.323124+00:00",
+  "published_at": "2026-12-04T19:50:00+00:00",
   "android": {
     "versionCode": 42,
     "version": "0.9.25",
@@ -9,10 +9,10 @@
     "sha256": "99f5fe3980f9aa2f7f43d529de460893a8818406b0034ad1da824ee5a3a6d2c9"
   },
   "macos": {
-    "build": 17,
+    "build": 18,
     "version": "0.9.25",
     "url": "https://impetus82.github.io/hnet-updates/macos/HNET-macOS-0.9.25.zip",
-    "sha256": "9ced517e66ebf195f81bbac21d1ea27d259266637bad93f19011d2d0655cb828"
+    "sha256": "ef561448cf56a332e2dbc48cac1ad8a184de1dc6e2615a2f71b9a5988d512772"
   },
   "windows": {
     "version": "0.9.23",
